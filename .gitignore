@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python cache
+pycache/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
+
+# IDE
+.vscode/

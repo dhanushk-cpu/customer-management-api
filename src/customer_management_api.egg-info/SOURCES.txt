@@ -1,0 +1,6 @@
+pyproject.toml
+src/customer_management_api.egg-info/PKG-INFO
+src/customer_management_api.egg-info/SOURCES.txt
+src/customer_management_api.egg-info/dependency_links.txt
+src/customer_management_api.egg-info/requires.txt
+src/customer_management_api.egg-info/top_level.txt
